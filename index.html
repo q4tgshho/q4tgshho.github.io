@@ -1,12 +1,316 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="es">
 <head>
-  <meta charset="utf-8">
-  <title>Best Power Banks for Travel</title>
-  <meta name="description" content="Simple guide to choose the perfect portable battery for your trips.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Power Banks para Viajeros - Tu Energía en Cualquier Lugar</title>
+    <style>
+        /* Estilos generales */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        /* Secciones */
+        section {
+            padding: 60px 0;
+        }
+        
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #1a2a6c;
+            font-size: 2.2rem;
+        }
+        
+        /* Introducción */
+        .intro {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            padding: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .intro p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+        
+        /* Características importantes */
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        
+        .feature-card {
+            flex: 1 1 300px;
+            background-color: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .feature-card h3 {
+            color: #1a2a6c;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+        
+        /* Comparativas */
+        .comparison {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            padding: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .comparison-placeholder {
+            background-color: #f8f9fa;
+            border: 2px dashed #dee2e6;
+            border-radius: 8px;
+            padding: 60px 20px;
+            text-align: center;
+            color: #6c757d;
+            font-size: 1.2rem;
+        }
+        
+        /* Galería de productos */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .product-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .product-card:hover {
+            transform: scale(1.03);
+        }
+        
+        .product-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .product-info {
+            padding: 20px;
+        }
+        
+        .product-info h3 {
+            margin-bottom: 10px;
+            color: #1a2a6c;
+        }
+        
+        /* Consejos */
+        .tips {
+            background-color: #e9ecef;
+            border-radius: 10px;
+            padding: 40px;
+        }
+        
+        .tips ul {
+            list-style-type: none;
+        }
+        
+        .tips li {
+            padding: 10px 0;
+            border-bottom: 1px solid #dee2e6;
+            position: relative;
+            padding-left: 30px;
+        }
+        
+        .tips li:before {
+            content: "✓";
+            color: #28a745;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #1a2a6c;
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 40px;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.2rem;
+            }
+            
+            .features {
+                flex-direction: column;
+            }
+            
+            .gallery {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            }
+        }
+    </style>
 </head>
 <body>
-  <h1>Welcome to my Power Bank Guide for Travelers ✈️🔋</h1>
-  <p>Here you'll find comparisons, tips and links to buy the best models of 2025.</p>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>Power Banks para Viajeros</h1>
+            <p>Mantén tus dispositivos cargados mientras exploras el mundo</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Introducción -->
+        <section class="intro">
+            <h2>Tu Energía Portátil en Cualquier Aventura</h2>
+            <p>Viajar por el mundo significa aventura, descubrimiento y experiencias inolvidables. Pero en la era digital, también significa mantener nuestros dispositivos electrónicos cargados para capturar momentos, navegar por ciudades desconocidas y mantenernos conectados.</p>
+            <p>Un power bank confiable es tan esencial para el viajero moderno como un pasaporte o una maleta. En esta guía, exploraremos todo lo que necesitas saber para elegir el power bank perfecto para tus aventuras globales.</p>
+        </section>
+
+        <!-- Características importantes -->
+        <section>
+            <h2>¿Qué Buscar en un Power Bank para Viajar?</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <h3>Capacidad</h3>
+                    <p>La capacidad se mide en mAh (miliamperios-hora). Para viajes largos, busca power banks con al menos 10,000 mAh, que pueden cargar un smartphone de 2 a 4 veces. Para viajes más extensos, considera modelos de 20,000 mAh o más.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Puertos y Velocidad de Carga</h3>
+                    <p>Múltiples puertos USB te permiten cargar varios dispositivos simultáneamente. Busca tecnología de carga rápida como Power Delivery (PD) o Quick Charge (QC) para reducir significativamente los tiempos de carga.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Portabilidad</h3>
+                    <p>El equilibrio entre capacidad y peso es crucial. Los power banks más pequeños y ligeros son ideales para mochileros, mientras que los de mayor capacidad son perfectos para viajes en los que el peso no es una limitación principal.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparativas -->
+        <section>
+            <h2>Comparativa de Power Banks</h2>
+            <div class="comparison">
+                <div class="comparison-placeholder">
+                    <p>Aquí irá tu tabla comparativa de power banks</p>
+                    <p>Puedes incluir información como: marca, modelo, capacidad, peso, número de puertos, precio, etc.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galería de productos -->
+        <section>
+            <h2>Power Banks Recomendados</h2>
+            <div class="gallery">
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/300x200/1a2a6c/ffffff?text=Power+Bank+1" alt="Power Bank compacto" class="product-img">
+                    <div class="product-info">
+                        <h3>Modelo Compacto</h3>
+                        <p>Ideal para viajes ligeros y cortos. Capacidad: 5,000-10,000 mAh.</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/300x200/b21f1f/ffffff?text=Power+Bank+2" alt="Power Bank de capacidad media" class="product-img">
+                    <div class="product-info">
+                        <h3>Modelo de Capacidad Media</h3>
+                        <p>Perfecto equilibrio entre capacidad y portabilidad. 10,000-20,000 mAh.</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/300x200/fdbb2d/333333?text=Power+Bank+3" alt="Power Bank de alta capacidad" class="product-img">
+                    <div class="product-info">
+                        <h3>Modelo de Alta Capacidad</h3>
+                        <p>Para viajes largos sin acceso a enchufes. Más de 20,000 mAh.</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/300x200/28a745/ffffff?text=Power+Bank+4" alt="Power Bank solar" class="product-img">
+                    <div class="product-info">
+                        <h3>Power Bank Solar</h3>
+                        <p>Carga con energía solar, ideal para aventuras al aire libre y emergencias.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Consejos para viajeros -->
+        <section>
+            <h2>Consejos para Viajeros</h2>
+            <div class="tips">
+                <ul>
+                    <li>Carga completamente tu power bank antes de cada viaje</li>
+                    <li>Verifica las regulaciones de aerolíneas sobre power banks (generalmente hasta 27,000 mAh en cabina)</li>
+                    <li>Considera un power bank con carga solar para emergencias en lugares remotos</li>
+                    <li>Invierte en un power bank resistente al agua y golpes para aventuras extremas</li>
+                    <li>Lleva siempre el cable correcto para tus dispositivos</li>
+                    <li>Para viajes largos, considera llevar dos power banks más pequeños en lugar de uno grande</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Power Banks para Viajeros - Tu energía en cualquier lugar del mundo</p>
+        </div>
+    </footer>
 </body>
 </html>
